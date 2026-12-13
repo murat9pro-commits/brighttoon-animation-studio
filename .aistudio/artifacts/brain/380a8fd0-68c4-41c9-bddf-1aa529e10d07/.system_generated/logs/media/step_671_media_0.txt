@@ -1,0 +1,139 @@
+# Uzun format 2D animasyon hikâyeleri: beş kanalın karşılaştırması
+
+Bu örneklerde en güçlü ortak mekanik, başlığın vaat ettiği sıra dışı kuralı veya aile/okul çatışmasını ilk 30 saniyede somut bir görüntü ve açık bir soru hâline getirmek. Tarama listesindeki en çok izlenen sekiz uzun video MSA’dan geliyor; bu, formatın diğer kanallardan daha iyi performans gösterdiğini tek başına kanıtlamaz, çünkü MSA’nın 27,9 milyon abonesiyle ölçeği çok farklı. CTR ve gerçek izleyici tutma yüzdeleri yalnızca kanal sahibinin YouTube Studio verisidir; burada 3., 6. ve 9. dakika incelemesi, videoda o anlarda görülen olay örgüsü işlevini anlatır.
+
+Veriler 13 Aralık 2026 tarihli YouTube sayfalarından alındı. İzlenme sayıları sayfadaki tam sayaç, kanal abonesi sayıları ise sayfada görünen yuvarlatılmış sayaçtır; sonraki günlerde değişebilir. Seçilen gerçek thumbnail’lerin montajı:
+
+![Beş kanaldan incelenen gerçek video thumbnail’leri](https://private-us-east-1.manuscdn.com/sessionFile/qkyhckbUzaSR1Cu2VHC0Cj/sandbox/fqtuDka6IJQufCiVmH2kNN-images_1797161264452_na1fn_L2hvbWUvdWJ1bnR1L3JlcG9ydHMveW91dHViZV9jYXNlL3RodW1iX21vbnRhZ2U.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvcWt5aGNrYlV6YVNSMUN1MlZIQzBDai9zYW5kYm94L2ZxdHVEa2E2SUpRdWZDaVZtSDJrTk4taW1hZ2VzXzE3OTcxNjEyNjQ0NTJfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzSmxjRzl5ZEhNdmVXOTFkSFZpWlY5allYTmxMM1JvZFcxaVgyMXZiblJoWjJVLmpwZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEQCICgz3ZgGnmpk40xpzMAuC95SwGM4qNkbkNSC8UEZRzyxAiA7o5dK8xqYB7WND1qiABG3ZqYcsKVnVIFOZp00g0vkVQ__)
+
+## Beş kanalın örnekleri ve ölçek farkı
+
+| Kanal | Sayfada görünen abone | İncelenen 8–15 dk örneği | Video görüntülenmesi | Formatın ayırt edici işareti |
+|---|---:|---|---:|---|
+| IfCatch | 3,69 bin | *What If You Became Perfect Whenever Your Crush Was Watching?* (41 fights, 0 losses), 9:15 | 693 bin | İkinci şahıs “sen” anlatımı; güç kuralı ve sayaçlı mücadele [1] [18] |
+| TOI / TOI-Histoire | 28,9 bin | *What If YOU Could Breathe Underwater Forever?*, 14:28 | 1,3 milyon | “Ya şöyle olsaydı?” kuralını günlük hayattaki görsel şakalara dönüştürüyor [2] |
+| MSA | 27,9 milyon | *A Billionaire Became My Personal Assistant!*, 13:07 | 46.981.121 | Hızlı melodram; okul, aile, kardeş ve statü çatışması [3] [4] |
+| Story Time Animated | 2,86 milyon | *I Changed From A Boy To A Girl*, 10:01 | 11 milyon | Birinci şahıs, otobiyografik gibi kurgulanan uzun itiraf hikâyesi [12] [19] |
+| Storybooth | 4,56 milyon | *Caught Backstabbing My Best Friends*, 9:30 | 798.999 | “Gerçek hikâye” anlatıcısı; okul arkadaşlığı ve pişmanlık [13] [20] |
+
+IfCatch ve TOI, 100 bin abone şartını karşılamasa da örnek videoları abone tabanlarının çok üzerinde izlenmiş. Bu yüzden onları başarı/outlier kıstasıyla karşılaştırmaya aldım. Story Time Animated ve Storybooth ise milyon seviyesinde abone tabanına sahip. Örneklerin seçimi, her kanalın 8–15 dakika aralığındaki uzun yatay videolarına dayanıyor.
+
+## Birleşik sıralamadaki en çok izlenen sekiz uzun video
+
+Sıralama seçilen beş kanalın taranan video havuzuna göre yapıldı. İlk sekizin tamamının MSA’dan çıkması, MSA’nın genel abone ve katalog ölçeğini yansıtır. Süre, tam görüntülenme ve abone sayıları sayfada görünen değerlerdir. Thumbnail açıklamaları indirilen görsellerin doğrudan incelenmesine dayanır. Açılış anlatımları 00:00–00:30 sahne incelemesidir; TOI ve MSA’nın bazı videolarında sayfa transkripti, diğerlerinde görsel-işitsel analiz kullanıldı. Son gruptaki kısa konuşma parçaları kelimesi kelimesine altyazı garantisi vermez.
+
+| # | Video, süre, izlenme, kanal abonesi | Gerçek thumbnail tasarımı | 00:00–00:30 açılış kancası |
+|---:|---|---|---|
+| 1 | [*A Billionaire Became My Personal Assistant!*](https://www.youtube.com/watch?v=HmcaRsF1Eck), **13:07**, **46.981.121**, **27,9 mn** [4] | Fuşya/mor zemin; pembe giyimli genç kız ve takım elbiseli erkek karakter önde, arkada yığınla kitap/masa ve para çağrışımı. Büyük başlık metni yok; zenginlik ile sıradan öğrenci hayatını yan yana koyuyor. | Aura kendini tanıtıp büyükannesini, ebeveyn kaybını ve bursla seçkin okula gidişini anlatıyor. “Things took a wild turn” dedikten sonra bisiklet kazasına geçiyor. Kanca, başarılı burs öğrencisinin başına gelen beklenmedik olayı sorduruyor. Diyalog yok; açılış anlatıcı monoloğu. |
+| 2 | [*My Legs Are Powerful*](https://www.youtube.com/watch?v=xplz2mfE_NY), **14:30**, **46.314.139**, **27,9 mn** [5] | Sarı saçlı karakterin jimnastik/ters duruş gibi görünen komik pozu, beyaz ve açık mavi alanlar; üstte **“I’M MULTI-TASKING RIGHT NOW”**. Beden komedisi ile kendinden emin yazı çarpışıyor. | Delilah koşu bandında açılıyor, sonra çocukluğuna geçiyor: amcasının ilgisi, kuzeni Rusty’nin kıskançlığı ve ortak doğum günü. 00:28’de Rusty’nin “Why does she get the bigger cake?” çıkışı çatışmayı görünür kılıyor. [5] |
+| 3 | [*No One Knows Why He Is Only Sweet To Me*](https://www.youtube.com/watch?v=mfpW4ml-G-E), **14:02**, **40.141.931**, **27,9 mn** [6] | Yağmurlu, mavi-gri sahnede bankta oturan iki genç; karakterlerden biri diğerine şemsiye tutuyor. Konuşma balonundaki **“STUPID GIRL!”** ile romantik yakınlık/sertlik karşıtlığı kuruluyor. | Vanya küçük kasabadaki tek ebeveynli ve mütevazı başlangıcı, annesinin büyük şehirde işlerini büyütmesini ve arka bahçedeki su parkını anlatıyor. Parlak zenginlik görüntüleri, “bu aile nasıl buraya geldi?” sorusunu açıyor. Açılışta esasen tek anlatıcı var. |
+| 4 | [*I’m too rich I get everything I want*](https://www.youtube.com/watch?v=8mY6zz-HRRI), **13:44**, **40.120.834**, **27,9 mn** [7] | Doygun pembe/mavi havuz sahnesi; kız karakter havuz yatağında, arka planda **BTS LIVE** sahne ekranları. Büyük yazı yok; para ve pop kültürüyle aşırı lüksü gösteriyor. | Tanya Manhattan’da yaşadığını, ailesinin zenginliğini ve babasının iş insanı, annesinin eski model olduğunu anlatıyor. Anneyi “a little wacko” diye nitelemesi ve annesinin Fransa diyaloğu, kusursuz zengin aile imajına bir çatlak açıyor. |
+| 5 | [*My Brothers won't let me date until 18!*](https://www.youtube.com/watch?v=JNb_qfFYPk4), **10:56**, **38.310.959**, **27,9 mn** [8] | Kırmızı saçlı genç kız merkezde; çevresinde erkek karakterler. Beyaz konuşma kartlarında **“YOU DON’T MESS WITH HER”** ve kısa meydan okuma ifadeleri; pembe-kırmızı ve koyu tonlar. Korunan/tehdit edilen genç kız imajı. | Tina zengin Polonyalı aileyi, milyarder babasını ve iki erkek kardeşini tanıtıyor. Yabancı biri kızını överken babanın aşırı korumacılığı ve annesinin yokluğu işaret ediliyor. “Mükemmel servet” ile gizli aile kısıtlaması karşıtlığı var; kısa bir yabancı diyaloğu da duyuluyor. |
+| 6 | [*My sister copies everything I do*](https://www.youtube.com/watch?v=UHHmbiMMcnc), **14:25**, **37.725.736**, **27,9 mn** [9] | Canlı pembe ve turuncu; birkaç karakterin şaşkın yüzleri, dövme/benzerlik iması. Balonlarda **“WHAAAT?!!”** ve **“MY TATTOO IS FAKE!!”**. Kopyalama temasını görsel şok ve aile kavgasıyla paketliyor. | Adeline “doğduğu günden beri yeminli düşmanı” olan ablası Sienna’yı anlatıyor. Melek kanadı/halo görünüşü, ardından yıkılan Lego kulesi ve şeytan boynuzları, dış görünüş-gerçek karakter zıtlığını ilk 30 saniyede kuruyor. “Only I knew she was pure evil” cümlesi yakın işitsel dökümden. [9] |
+| 7 | [*I got 20 million followers in Tiktok, and now my parents abandoned me*](https://www.youtube.com/watch?v=GXK2FO3Blzc), **13:18**, **37.703.829**, **27,9 mn** [10] | Turkuaz fon, TikTok simgeleri ve karakter; turuncu hayvan figürünün üstünde **“22M”**. Parlak sosyal medya başarısı ile aileden kopma vaadi karşı karşıya. | Cleo sakarlığını ve TikTok şöhretini anlatıyor; ekranda “76M Followers” ve 1.000 dolarlık çekiliş vaadi görülüyor, ardından lüks arabalar beliriyor. Başlık 20 milyon derken açılış grafiğinde 76M yazması görsel/metin tutarsızlığıdır. Diyalog yok. |
+| 8 | [*Mom Treats Me Like A Baby, I'm 15*](https://www.youtube.com/watch?v=7utVcvc7EZg), **14:36**, **37.656.162**, **27,9 mn** [11] | Turkuaz küçük havuzda anne ve çocuk; **“MY BABY IS DROWNING”** / **“IT’S JUST 3 FEET!”** yazıları. Görünürde küçük risk ile annenin aşırı alarmı arasındaki komedi. | Danielle ikiz kardeşi Ivy’yi, babalarının yokluğunu ve annelerinin aşırı korumacı oluşunu anlatıyor. Bebeklerin yatakta, banyoda bile kask takması ve evin minderlerle kaplanması, abartılı ebeveyn davranışını ilk yarım dakikada kanıtlıyor. Anne kısa bir cümleyle diyaloga giriyor. |
+
+Kancaların güvenilir ortak noktası, uzun bir açıklamadan önce izleyiciye “kuralı” veya “sorunu” göstermek: kask takan bebek, kardeşin sabotajı, görünmeyen bir sosyal güç, ya da beklenmedik bir aile sırrı. MSA’nın bazı sayfa kayıtları açılış metnini kelimesi kelimesine sağlıyor; çoğunda ilk 30 saniyenin tam altyazısı dışarıdan alınamadı. Bu nedenle tabloda sahne sırası ve duyulan kısa parçalar var, eksiksiz ve kesin transkript iddiası yok.
+
+> TOI’nin Fransızca açılışı soruyu doğrudan ortaya koyuyor: “Et si tu pouvais respirer sous l'eau pour toujours ?” [2]
+
+> MSA’nın kardeş rekabeti açılışı görünüş/karakter karşıtlığını şu cümleyle kilitliyor: “Only I knew she was pure evil.” [9]
+
+## 3., 6. ve 9. dakikadaki hikâye motoru
+
+YouTube’un kendi açıklamasında ilk 30 saniye “Intro” yüzdesi, o işaretin ardından videoda kalan izleyicilerin oranıdır. Platform ayrıca retention çizgisinde düşüş, artış ve yeniden izleme alanlarını Studio’da gösterir. Rakip kanalların bu grafikleri herkese açık değildir. Aşağıdaki zamanlar, videoda görülen olay örgüsü hamleleridir; gerçek retention sıçraması oldukları iddia edilmiyor. [14]
+
+| Kanal ve örnek | Gerçek bölüm yapısı / yaklaşık olay saatleri | 3., 6. ve 9. dakika işlevi |
+|---|---|---|
+| IfCatch — *Perfect Whenever Your Crush Was Watching* | Açık YouTube chapter listesi bulunmuyor. Analiz edilen örnek 9:15; “41 dövüş, 0 yenilgi” sayacı ve yeni okul/karakter geçişleriyle ilerliyor. | **3:** elit Ashford Academy ve Maya’nın geçmişi yeni sosyal çatışmayı açıyor. **6:** Chase kameralarla Red’in sırrını ortaya çıkarma tehdidi getiriyor. **9:** balo/43. dövüşte sır açığa çıkma noktasına taşınıyor; son çözüm duygusal ters köşe. [18] |
+| TOI — *Breathe Underwater Forever* | 14:28’lik video, tam Fransızca transkriptte tek bir ikinci şahıs hikâyesi olarak ilerliyor; kamuya açık chapter başlığı yok. | **3:** sualtı hokeyi ve kamera yarışması, güç için bir amaç yaratıyor. **6:** batık feribot ve aşağı inen ışık, keşif sorusunu büyütüyor. **9:** saklanacak yer, deniz canlıları ve biyolüminesans görsel ödül sunuyor. [2] |
+| MSA — *My Legs Are Powerful* | YouTube’un otomatik chapter’ları 8 bölüm: outsider çocukluk; aile çatışması; yeni karşılaşmalar; Rusty’nin sırrı; gerçeği keşfetme; okul dansı ve beklenmedik bağ; dolandırıcıyla yüzleşme; adalet. | **3:10:** “Tension and new encounters”; **6:19:** “Uncovering the truth”; **8:19:** “Unlikely bond and school dance”. Üç zaman da yeni bir olay ve daha yüksek duygusal riskle hikâyeyi yeniden açıyor. [5] |
+| Story Time Animated — *I Changed From A Boy To A Girl* | Kamuya açık metin kaydında chapter listesi yok; incelenen 10:01’lik örnek 3–4 ana periyoda ayrılıyor. | **3:** okulda aidiyet ve kimlik arayışı; **6:** zorbalığın yükselmesi ve kardeş desteği; **9:** yeni yaşam, destek ilişkisi ve anlatının kapanışa bağlanması. [12] |
+| Storybooth — *Caught Backstabbing My Best Friends* | Otomatik chapter’lar: “Betraying my best friends” 0:00; “Defending Celine” 1:32; “Facing false rumors” 3:30; “High school toxicity” 6:24. Video açıklaması Ines’in tek arkadaşlık hikâyesini tanımlar. | **3:** yanlış söylentiler aşamasına geçiş; **6:** okul arkadaş grubundaki toksik dinamiklerin adı konuyor. **9:** video 9:30’a yaklaşırken sonuç/duygu kapanışına gider; tam son-dakika olayını kelimesi kelimesine doğrulayan altyazı kaydı yok. [13] |
+
+MSA örneklerindeki chapter yoğunluğu belirgin: *My Legs Are Powerful* 8; *I’m too rich…* 9; *My sister copies everything I do* 10; *Mom Treats Me Like A Baby* 8; TikTok örneği 11 otomatik bölüme ayrılmış. Örneğin *My sister copies…* için chapter’lar aile favorisinden intikama, doğum günü yüzleşmesine, arkadaşlık kırılmasına ve uzlaşmaya ilerliyor. Bu başlıklar YouTube’un otomatik oluşturduğu chapter etiketleridir; üreticinin resmî senaryo başlıkları olarak sunulmuyor. [5] [7] [9] [10] [11]
+
+> IfCatch’in açılışı sayacı, karakteri ve hemen doğacak değişimi tek nefeste veriyor: “41 fights. 0 losses. Number 42 is 1 second away.” [18]
+
+> Storybooth’un açılışı mutlu arkadaşlık montajını bir itirafla kesiyor: “But... I messed it up.” [13]
+
+## Görsel, kurgu ve ses ekonomisi
+
+Aşağıdaki sayılar birer video örneğine yönelik görsel tarama tahminleridir; kanal ortalaması değildir. 9 dakikaya indirgenmiş tek bir ortalama vermek, 10–14 dakikalık örnekleri ve Storybooth’un çok sahneli anlatısını yanlış karşılaştırır. Temsilî dört örnekte 9 dakikalık ölçekte yaklaşık 9–16 arka plan/ortam görülüyor. Karakter tasarımı ise örneğe göre 4 ana rolden yaklaşık 15 görünür karaktere uzanıyor. Storybooth için görsel analiz 55’in üzerinde ortam ve 25’in üzerinde karakter tahmin etti; dört chapter’lı video için bu yüksek ve belirsiz bir görsel sayımıdır.
+
+| Örnek | Arka plan ve karakter tahmini | Ekran kartı / sayaç | Kamera ve ses |
+|---|---|---|---|
+| IfCatch, 9:15 | Yaklaşık 9 ortam, 12 merkezî/görünür karakter | “41 fights / 0 losses”, “600 people”; okul adı ve gün kartları | 2–4 saniyede bir kesme; yumrukta titreşim/çizgi, güç dönüşümünde parıltı. İkinci şahıs anlatımı baskın; kısa diyaloglar. Okul sahnelerinde enerjik müzik, çatışmada daha gergin müzik. [18] |
+| TOI, 14:28 | 16–20 ortam; 4 ana rol ve kalabalık figürler | “Baisse les yeux” gibi yazı tahtası; plaj sineması yarışma afişi; telefondaki saat | Ortalama 3–5 saniyelik kesmeler; su üstü/altı arasında kaydırma ve basit yakınlaşma. Fransızca ikinci şahıs anlatım; baloncuk, yazı ve telefon bildirim efektleri. [2] |
+| MSA, 14:30 örneği | Yaklaşık 22 ortam, 6 konuşan/görünür ana rol | Yaş-boy kartları, karnedeki notlar, “Danger” kartı | Sert kesmeler, yüzlerde basit yakınlaşma/kaydırma. Tek ana anlatıcı, kısa diyaloglar; çoğunlukla parlak müzik, hastalık gibi sahnelerde ton biraz düşüyor. [5] |
+| Story Time Animated, 10:01 | Yaklaşık 18 ortam ve 15 tasarım | 08:07’de “A year after the surgery” zaman kartı | 2–4 saniyede bir geçiş; düşünce balonları, yakınlaşma ve kısa kaydırmalar. Birinci şahıs anlatımı ve devamlı hafif pop müziği; efekt kullanımı seyrek. [12] |
+| Storybooth, 9:30 | Yüksek belirsizlikli taramada 55+ ortam ve 25+ karakter | Sınıf/yıl yazıları, “The Squad” gibi grup kartları | 2–4 saniyelik görsel değişim tahmini; fotoğraf, harita, bildirim ve nesne yakın planı. Birinci şahıs anlatım; bölüm değişimlerinde kısa müzik/efekt ve yaklaşık bir saniyelik duraklamalar. [13] |
+
+Cümle hızları için yayınlanmış bir kelime/dakika ölçüsü yok; bu nedenle sayı üretmiyorum. İzlenen örneklerde IfCatch ve MSA daha ritmik/hızlı, TOI ve Story Time Animated daha akıcı ve açıklayıcı; Storybooth ise itiraf ve bölüm geçişlerinde kısa duraklamalar kullanıyor. Müzik katmanları ses dosyasından ayrı analiz edilmediği için bu nitelemeler işitsel örnek izlemeye dayanıyor. Sabit kare hissini azaltan temel araç, büyük kamera animasyonu değil, anlatı cümlesiyle eşzamanlı plan değişimi, yüz yakın planı, yazı kartı ve küçük efekt kullanımı.
+
+> TOI’nin ilk yarım dakikası görsel karşılığı olan kısa cümleler kullanıyor: “Tu t'attends à tousser. À la place…” [2]
+
+> Story Time Animated açılışı geçmiş-şimdi ayrımını tek anlatıcıyla kuruyor: “Hi! My name is Jamelia, but that wasn’t always the case.” [12]
+
+## Klavye Delikanlısı için Türkiye pazarı denemesi
+
+Mevcut kanalın YouTube Studio verisi olmadan belirli bir konunun CTR’sinin “en yüksek” olduğu söylenemez. YouTube, CTR’yi thumbnail gösteriminden sonra videoyu izleme sıklığı olarak tanımlar; izleyicinin ne kadar kaldığını ise ayrı retention ve ortalama izlenme süresi metrikleriyle ölçer. Bu veriler kanal sahibinin Studio hesabında görünür. Aşağıdaki konu ve paketleme önerisi, incelenen kanallarda sık görülen okul çatışması, aile sırrı, güç kuralı ve geri dönen sonuç mekaniklerine dayanan bir test hipotezidir. [14] [15]
+
+**Önerilen başlık:** *Okulda Söylediğim Her Yalan Gerçek Oldu!* Alt başlık/ilk karede “24 saat boyunca” sayacı kullanılabilir.
+
+**00:00 kancası:** “Öğretmene ‘babam bugün veli toplantısına geliyor’ dedim. Babam şehir dışındaydı. Öğle zilinde sınıf kapısı açıldı ve içeri babam girdi. Sonra tahtada sayaç belirdi: **23:41:08**. Söylediğim her yalan, 24 saat içinde gerçek oluyordu.”
+
+| Zaman | Hikâye adımı ve izleyici sorusu |
+|---|---|
+| 0:00–0:30 | Soğuk açılış: veli toplantısında olmayan babanın kapıda belirmesi ve 24 saatlik sayaç. “Bu kural daha neyi gerçek yapacak?” sorusu. |
+| 0:30–1:30 | Kuralı kısa örnekle kanıtla: küçük bir okul yalanı kısa sürede gerçek olur. Sayaç kuralını tek cümlede sabitle; uzun açıklama veya erken abone çağrısı yok. |
+| 1:30–3:00 | Başkarakter sosyal kabul için “sınıf temsilcisiyim” der. Öğretmen görev verir; yalan statüye dönüşür ama sorumluluk da getirir. |
+| 3:00–4:30 | İkinci yalanla okul etkinliğinde avantaj kazanır; arkadaşının gözüne girer. Her “kazanç” yeni bir borç/çelişki doğurur. |
+| 4:30–6:00 | Yalanların birleşmesi görünür olur: sınıf sunumu, veli toplantısı ve arkadaşın beklentileri aynı saate yığılır. Ekrandaki sayaç her sahnede azalsın. |
+| 6:00–7:30 | Büyük hata: başkarakter arkadaşını korumak için suçu üstlenir. Bu yeni yalan arkadaşın durumunu kötüleştirir; karakter gücü kullanarak sorunu çözemez. |
+| 7:30–8:30 | Babası gerçekten okulda belirmiştir. Onun gelişi sihirli kuralı sürdürürken aile bağını somutlaştırır; başkarakter kendi yalanlarının başkalarına verdiği zararı görür. |
+| 8:30–9:15 | Kahraman gerçeği söyler, arkadaşından özür diler ve sorumluluğu alır. Sayaç durur; finalde babasıyla küçük, içten bir çözüm. Yeni bir ters köşe yerine duygusal kapanış. |
+
+**Thumbnail:** Ortadan ikiye bölünmüş sınıf kapısı. Solda panik içindeki öğrenci ve kırmızı konuşma balonu “BABAM GELİYOR”; sağda kapıda gerçekten beliren baba. Üst köşede okunaklı dijital sayaç **24:00**. Sarı/yeşil sayaç, kırmızı yalan balonu ve mavi sınıf fonu; yazı en fazla 3–4 kelime: **“YALANIM GERÇEK OLDU”**. Görsel, videonun ilk 30 saniyesindeki olayı gerçekten göstermeli.
+
+İzlenme saati için basit planlama hesabı: 4.000 saat, 240.000 dakika izlenmeye eşittir. Nitelikli uzun video izlenmelerinin ortalaması 4 dakika olursa yaklaşık 60.000 izlenme; 5 dakika olursa 48.000 izlenme gerekir. Bu yalnızca aritmetik örnektir; her izlenmenin nitelikli sayılacağı veya kanalın YPP’ye kabul edileceği anlamına gelmez. 13 Aralık 2026 itibarıyla resmî uygunluk sayfasında reklam gelir paylaşımına başvuru için 1.000 abone ve son 12 ayda 4.000 uygun herkese açık izlenme saati yazıyor; ayrıca politika şartları ve kanal incelemesi uygulanıyor. YouTube’un 10 Ağustos 2026 duyurusu, 1 Şubat 2027’den itibaren yeni başvuranlarda bu eşiğin 8.000 saate, Shorts alternatifinin 20 milyon nitelikli görüntülenmeye çıkacağını söylüyor. Bu nedenle yayın planı 2027’de başvuru yapacak yeni bir kanal için daha yüksek eşiği de hesaba katmalı. [16] [17]
+
+## İncelenen video kaynakları
+
+| Kanal | İncelenen video | Birincil kanıt |
+|---|---|---|
+| IfCatch | [*What If You Became Perfect Whenever Your Crush Was Watching?*](https://www.youtube.com/watch?v=4_kUQhT7G5Y) | Sayaçlı açılış, 3/6/9 dakika olayları, görsel/ses örneği [18] |
+| TOI | [*What If YOU Could Breathe Underwater Forever?*](https://www.youtube.com/watch?v=lYMMQPGFaTw) | Video sayfası, tam Fransızca transkript, sahne ve ses örneği [2] |
+| MSA | [*A Billionaire Became My Personal Assistant!*](https://www.youtube.com/watch?v=HmcaRsF1Eck) | Tam sayaç, chapter, açılış ve thumbnail [4] |
+| MSA | [*My Legs Are Powerful*](https://www.youtube.com/watch?v=xplz2mfE_NY) | Tam sayaç, chapter, açılış ve thumbnail [5] |
+| MSA | [*No One Knows Why He Is Only Sweet To Me*](https://www.youtube.com/watch?v=mfpW4ml-G-E) | Tam sayaç, süre ve thumbnail [6] |
+| MSA | [*I’m too rich I get everything I want*](https://www.youtube.com/watch?v=8mY6zz-HRRI) | Tam sayaç, chapter, açılış ve thumbnail [7] |
+| MSA | [*My Brothers won't let me date until 18!*](https://www.youtube.com/watch?v=JNb_qfFYPk4) | Tam sayaç, süre, açılış ve thumbnail [8] |
+| MSA | [*My sister copies everything I do*](https://www.youtube.com/watch?v=UHHmbiMMcnc) | Tam sayaç, chapter ve erişilebilir sayfa transkripti [9] |
+| MSA | [*I got 20 million followers in Tiktok, and now my parents abandoned me*](https://www.youtube.com/watch?v=GXK2FO3Blzc) | Tam sayaç, chapter, açılış ve thumbnail [10] |
+| MSA | [*Mom Treats Me Like A Baby, I'm 15*](https://www.youtube.com/watch?v=7utVcvc7EZg) | Tam sayaç, chapter, açılış ve thumbnail [11] |
+| Story Time Animated | [*I Changed From A Boy To A Girl*](https://www.youtube.com/watch?v=Nh9FtD4pLL4) | Açılış, görsel kurgu ve ses analizi [12] |
+| Storybooth | [*Caught Backstabbing My Best Friends*](https://www.youtube.com/watch?v=eGMyseeWsAU) | Sayfa sayacı, otomatik chapter’lar ve açılış [13] |
+
+## Kaynaklar
+
+[1]: https://www.youtube.com/@IfCatch/videos "IfCatch video listesi ve kanal bilgisi"
+[2]: https://www.youtube.com/watch?v=lYMMQPGFaTw "TOI: What If YOU Could Breathe Underwater Forever?"
+[3]: https://www.youtube.com/@MSA.official "MSA resmi kanalı"
+[4]: https://www.youtube.com/watch?v=HmcaRsF1Eck "MSA: A Billionaire Became My Personal Assistant!"
+[5]: https://www.youtube.com/watch?v=xplz2mfE_NY "MSA: My Legs Are Powerful"
+[6]: https://www.youtube.com/watch?v=mfpW4ml-G-E "MSA: No One Knows Why He Is Only Sweet To Me"
+[7]: https://www.youtube.com/watch?v=8mY6zz-HRRI "MSA: I’m too rich I get everything I want"
+[8]: https://www.youtube.com/watch?v=JNb_qfFYPk4 "MSA: My Brothers won't let me date until 18!"
+[9]: https://www.youtube.com/watch?v=UHHmbiMMcnc "MSA: My sister copies everything I do"
+[10]: https://www.youtube.com/watch?v=GXK2FO3Blzc "MSA: I got 20 million followers in Tiktok, and now my parents abandoned me"
+[11]: https://www.youtube.com/watch?v=7utVcvc7EZg "MSA: Mom Treats Me Like A Baby, I'm 15"
+[12]: https://www.youtube.com/watch?v=Nh9FtD4pLL4 "Story Time Animated: I Changed From A Boy To A Girl"
+[13]: https://www.youtube.com/watch?v=eGMyseeWsAU "Storybooth: Caught Backstabbing My Best Friends"
+[14]: https://support.google.com/youtube/answer/9314415?hl=en "YouTube Help: Measure key moments for audience retention"
+[15]: https://support.google.com/youtube/answer/12942217?hl=en "YouTube Help: Content tab analytics tips"
+[16]: https://support.google.com/youtube/answer/72851?hl=en "YouTube Partner Program overview and eligibility"
+[17]: https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ "YouTube: New opportunities to earn and changes to the YouTube Partner Program"
+[18]: https://www.youtube.com/watch?v=4_kUQhT7G5Y "IfCatch: 41 Fights, 0 Losses"
+[19]: https://www.youtube.com/@StoryTimeAnimated "Story Time Animated resmi kanalı"
+[20]: https://www.youtube.com/@Storybooth "Storybooth resmi kanalı"

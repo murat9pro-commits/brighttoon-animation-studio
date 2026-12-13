@@ -1,0 +1,6 @@
+{
+  "name": "Milyarder İkiz Tuzağı — Çöp Adam Stüdyosu",
+  "description": "Seslendirmeye senkron 2D mürekkep-kağıt çöp adam animasyon stüdyosu ve MP4 video üreticisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
