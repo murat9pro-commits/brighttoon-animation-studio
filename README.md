@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# BrightToon Animation Studio
 
-# Run and deploy your AI Studio app
+TypeScript-based animation workspace exported from Google AI Studio for creating **YouTube Shorts (9:16)** and **horizontal YouTube videos (16:9)**, complete with built-in sample projects.
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/97fb28b9-8c3c-461a-8023-6273b9e5bb7b
+## Features
+- **Aspect-ratio workflows:** Switch between vertical short-form (9:16) and standard horizontal (16:9) layouts.
+- **Sample presets:** Start from included examples and adapt scenes or prompts.
+- **Local dev setup:** Vite/TypeScript app paired with `server.ts` for local iteration.
 
 ## Run Locally
-
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+2. Set `GEMINI_API_KEY` in `.env.local` to your Gemini API key.
 3. Run the app:
    `npm run dev`
+
+## Repository Notes
+- Original AI Studio reference: `https://ai.studio/apps/97fb28b9-8c5c-461a-8023-6273b9e5bb7b`
+- Keep `.env.local` out of commits; use `.env.example` as a reference.
